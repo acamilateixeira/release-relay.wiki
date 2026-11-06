@@ -6,6 +6,7 @@
 - [Product and workflows](https://github.com/acamilateixeira/release-relay/wiki/Product-and-workflows)
 - [Architecture and data](https://github.com/acamilateixeira/release-relay/wiki/Architecture-and-data)
 - [GitHub integration](https://github.com/acamilateixeira/release-relay/wiki/GitHub-integration)
+- [API reference](https://github.com/acamilateixeira/release-relay/wiki/API-reference)
 - [Security and privacy](https://github.com/acamilateixeira/release-relay/wiki/Security-and-privacy)
 - [Testing and QA](https://github.com/acamilateixeira/release-relay/wiki/Testing-and-QA)
 - [Deployment and operations](https://github.com/acamilateixeira/release-relay/wiki/Deployment-and-operations)

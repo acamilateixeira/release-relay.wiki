@@ -10,6 +10,7 @@ O Release Relay ajuda agências a entregar um site com evidências. A entrega re
 | [Product and workflows](https://github.com/acamilateixeira/release-relay/wiki/Product-and-workflows) | Roles, project setup, release review and client handoff. |
 | [Architecture and data](https://github.com/acamilateixeira/release-relay/wiki/Architecture-and-data) | Components, boundaries, entities and state transitions. |
 | [GitHub integration](https://github.com/acamilateixeira/release-relay/wiki/GitHub-integration) | Public Actions evidence, failure handling and release identity. |
+| [API reference](https://github.com/acamilateixeira/release-relay/wiki/API-reference) | Current endpoints, example and error responses. |
 | [Security and privacy](https://github.com/acamilateixeira/release-relay/wiki/Security-and-privacy) | Owner isolation, share links, secrets and release gates. |
 | [Testing and QA](https://github.com/acamilateixeira/release-relay/wiki/Testing-and-QA) | Automated checks, API collection and product acceptance scenarios. |
 | [Deployment and operations](https://github.com/acamilateixeira/release-relay/wiki/Deployment-and-operations) | Environments, publication, monitoring and rollback. |
